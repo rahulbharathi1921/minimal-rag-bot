@@ -18,8 +18,8 @@ A simple Retrieval-Augmented Generation (RAG) chatbot using LangChain, Ollama, a
 
 1. **Clone the repository**:
    ```bash
-   git clone <your-repo-url>
-   cd minimalRAGBOT-work
+   git clone https://github.com/YOUR_USERNAME/minimal-rag-bot.git
+   cd minimal-rag-bot
    ```
 
 2. **Create and activate a virtual environment**:
